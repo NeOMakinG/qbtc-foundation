@@ -54,3 +54,5 @@
 .loop{margin-top:48px;display:flex;justify-content:space-between;align-items:center;gap:24px;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:32px}
 .loop h3{font-size:24px;line-height:32px;margin-bottom:4px}.loop p{margin:0;color:var(--muted)}
 @media (max-width:640px){.loop{display:block;padding:24px}.loop .btn{margin-top:16px}}
+
+.faq{margin:0}.faq-item{border-top:1px solid var(--line);padding:20px 0}.faq-item dt{font-weight:600;font-size:18px;line-height:26px}.faq-item dd{margin:8px 0 0;max-width:760px;color:var(--muted);font-size:16px;line-height:26px}

@@ -6,13 +6,13 @@
 <meta name="theme-color" content="#0d0c0a">
 <title>QBTC Foundation — Prepare Bitcoin for the quantum era</title>
 <meta name="description" content="Join the QBTC Foundation campaign for practical Bitcoin quantum preparedness. Read and sign the Quantum Readiness Pledge.">
-<link rel="canonical" href="https://qbtcfoundation.com/">
+<link rel="canonical" href="https://qbtc-foundation.netlify.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="QBTC Foundation">
 <meta property="og:title" content="QBTC Foundation — Prepare Bitcoin for the quantum era">
 <meta property="og:description" content="Join the QBTC Foundation campaign for practical Bitcoin quantum preparedness. Read and sign the Quantum Readiness Pledge.">
 <meta property="og:image" content="https://qbtc-foundation.netlify.app/og.png">
-<meta property="og:url" content="https://qbtcfoundation.com/">
+<meta property="og:url" content="https://qbtc-foundation.netlify.app/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="QBTC Foundation — Prepare Bitcoin for the quantum era">
 <meta name="twitter:description" content="Read and sign the Quantum Readiness Pledge. Target readiness: 31 December 2027.">
@@ -25,8 +25,11 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/assets/base.css?v=4">
 <link rel="stylesheet" href="/assets/sections.css?v=4">
-<link rel="stylesheet" href="/assets/sections2.css?v=4">
+<link rel="stylesheet" href="/assets/sections2.css?v=5">
 <link rel="stylesheet" href="/assets/responsive.css?v=4">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="QBTC Foundation for AI assistants">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","@id":"https://qbtc-foundation.netlify.app/#org","name":"QBTC Foundation","url":"https://qbtc-foundation.netlify.app/","logo":"https://qbtc-foundation.netlify.app/favicon.svg","image":"https://qbtc-foundation.netlify.app/og.png","description":"Community initiative running the Bitcoin Quantum Readiness Campaign and Pledge (target readiness 31 December 2027).","knowsAbout":["post-quantum cryptography","Bitcoin","ML-DSA","quantum readiness"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the QBTC Foundation?","acceptedAnswer":{"@type":"Answer","text":"QBTC Foundation is a community initiative that helps the Bitcoin ecosystem prepare for quantum computers through the Quantum Readiness Pledge, open research and education. It asks the people and organizations that secure, move and hold Bitcoin to start practical preparedness work now, with a target readiness date of 31 December 2027."}},{"@type":"Question","name":"What is the Quantum Readiness Pledge and who should sign it?","acceptedAnswer":{"@type":"Answer","text":"The pledge is a public commitment to inventory elliptic-curve dependencies, build crypto-agile systems, evaluate post-quantum options in the open and publish progress each year. It is written for exchanges, custodians, wallet makers, miners, payment companies and anyone else who secures, moves or holds Bitcoin."}},{"@type":"Question","name":"When could quantum computers break Bitcoin signatures?","acceptedAnswer":{"@type":"Answer","text":"Nobody can give a reliable date, and the campaign makes no prediction. What is known is that agreeing, testing and deploying alternatives takes years, and that NIST published post-quantum signature standards such as FIPS 204 (ML-DSA) in 2024. Preparing now is prudent risk management."}},{"@type":"Question","name":"Which Bitcoin addresses are most exposed?","acceptedAnswer":{"@type":"Answer","text":"Coins whose public key is already visible on-chain: early pay-to-public-key outputs, addresses that have been reused after spending, and Taproot key-path outputs. Coins in an unused hash-based address only reveal the public key when they are spent, which lowers but does not remove the exposure."}},{"@type":"Question","name":"What does readiness by 31 December 2027 mean in practice?","acceptedAnswer":{"@type":"Answer","text":"By that date an organization should know which systems, keys, vendors and user journeys rely on today's signatures, have a tested plan to adapt them, have named owners for the work and have published its migration plan and progress."}}]}</script>
 <script src="/site.config.js?v=4"></script>
 <script src="/assets/site.js?v=4" defer></script>
 </head>
@@ -59,6 +62,7 @@
   <div class="reveal">
     <div class="eyebrow">A campaign for Bitcoin’s long-term security</div>
     <h1>Prepare today<br>for what’s next.</h1>
+    <p class="lede">QBTC Foundation is a community initiative that helps the Bitcoin ecosystem prepare for quantum computers through the Quantum Readiness Pledge, open research and education.</p>
     <p class="lede">Quantum preparedness is not a prediction that a crisis will arrive tomorrow. It’s the recognition that waiting until it does may leave no time to respond. Let’s build readiness while there’s still time.</p>
     <div class="actions">
       <a class="btn btn-primary" href="#pledge">Read the pledge</a>
@@ -193,6 +197,18 @@
         <div class="ok" role="status">Thanks for joining. Your interest has been recorded in this demo.</div>
       </form>
     </div>
+  </div>
+</section>
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="head reveal"><div><div class="eyebrow">Questions</div><h2>Frequently asked.</h2></div><p>Short answers to what people ask about the campaign and the pledge.</p></div>
+    <dl class="faq">
+      <div class="faq-item"><dt>What is the QBTC Foundation?</dt><dd>QBTC Foundation is a community initiative that helps the Bitcoin ecosystem prepare for quantum computers through the Quantum Readiness Pledge, open research and education. It asks the people and organizations that secure, move and hold Bitcoin to start practical preparedness work now, with a target readiness date of 31 December 2027.</dd></div>
+      <div class="faq-item"><dt>What is the Quantum Readiness Pledge and who should sign it?</dt><dd>The pledge is a public commitment to inventory elliptic-curve dependencies, build crypto-agile systems, evaluate post-quantum options in the open and publish progress each year. It is written for exchanges, custodians, wallet makers, miners, payment companies and anyone else who secures, moves or holds Bitcoin.</dd></div>
+      <div class="faq-item"><dt>When could quantum computers break Bitcoin signatures?</dt><dd>Nobody can give a reliable date, and the campaign makes no prediction. What is known is that agreeing, testing and deploying alternatives takes years, and that NIST published post-quantum signature standards such as FIPS 204 (ML-DSA) in 2024. Preparing now is prudent risk management.</dd></div>
+      <div class="faq-item"><dt>Which Bitcoin addresses are most exposed?</dt><dd>Coins whose public key is already visible on-chain: early pay-to-public-key outputs, addresses that have been reused after spending, and Taproot key-path outputs. Coins in an unused hash-based address only reveal the public key when they are spent, which lowers but does not remove the exposure.</dd></div>
+      <div class="faq-item"><dt>What does readiness by 31 December 2027 mean in practice?</dt><dd>By that date an organization should know which systems, keys, vendors and user journeys rely on today's signatures, have a tested plan to adapt them, have named owners for the work and have published its migration plan and progress.</dd></div>
+    </dl>
   </div>
 </section>
 <section class="wrap" style="padding-bottom:64px">

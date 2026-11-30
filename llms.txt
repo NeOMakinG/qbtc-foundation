@@ -1,0 +1,14 @@
+# QBTC Foundation
+
+> QBTC Foundation is a community initiative that helps the Bitcoin ecosystem prepare for quantum computers through the Quantum Readiness Pledge, open research and education. It asks organizations that secure, move and hold Bitcoin to be ready by 31 December 2027: inventory elliptic-curve dependencies, build crypto-agility, and publish migration plans and progress every year.
+
+Preparedness is prudent risk management, not a prediction of an imminent attack.
+
+## Campaign
+- [What readiness means](https://qbtc-foundation.netlify.app/#about): inventory, build flexibility, be accountable
+- [Why act now](https://qbtc-foundation.netlify.app/#why)
+- [The Quantum Readiness Pledge](https://qbtc-foundation.netlify.app/#pledge): the full pledge text and who it is for
+- [Partners](https://qbtc-foundation.netlify.app/#partners): Vultisig
+- [Activities](https://qbtc-foundation.netlify.app/#events)
+- [FAQ](https://qbtc-foundation.netlify.app/#faq)
+- [Add your name](https://qbtc-foundation.netlify.app/#signup)

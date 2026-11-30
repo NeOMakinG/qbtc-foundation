@@ -39,3 +39,7 @@ npx netlify-cli deploy --prod --dir .
 ## Custom domain
 
 In Netlify: Site configuration → Domain management → Add `qbtcfoundation.com`. Then at the DNS provider (GoDaddy): point the apex `A` record to `75.2.60.5` and set `www` as a `CNAME` to the site's `*.netlify.app` name. Netlify issues the HTTPS certificate automatically.
+
+## Canonical domain
+
+The canonical URL, `og:url`, `robots.txt`, `sitemap.xml` and `llms.txt` point at `https://qbtc-foundation.netlify.app/` because that is what serves this site today. Once qbtcfoundation.com points at Netlify, replace `https://qbtc-foundation.netlify.app` with `https://qbtcfoundation.com` in those five places (`grep -rl qbtc-foundation.netlify.app .`) and redeploy.
